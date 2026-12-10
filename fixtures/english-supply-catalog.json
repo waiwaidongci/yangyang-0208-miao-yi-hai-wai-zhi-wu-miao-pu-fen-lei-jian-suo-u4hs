@@ -1,0 +1,30 @@
+{
+  "catalog": {
+    "code": "EN-SUPPLY-2026",
+    "title": "English Supply Catalogue 2026",
+    "locale": "en",
+    "approved_at": 1799999992
+  },
+  "groups": [
+    {
+      "name": "fullmoon maple",
+      "taxon": "AC-002",
+      "count": 254,
+      "reference_template": "English Supply Catalogue 2026, p.{page}, entry FM-{entry}",
+      "page_base": 12,
+      "entries_per_page": 8
+    },
+    {
+      "name": "garden maple",
+      "taxon": "AC-002",
+      "count": 1,
+      "reference": "English Supply Catalogue 2026, p.011, entry GM-01"
+    },
+    {
+      "name": "bigleaf hydrangea",
+      "taxon": "HY-005",
+      "count": 1,
+      "reference": "English Supply Catalogue 2026, p.042, entry BH-01"
+    }
+  ]
+}

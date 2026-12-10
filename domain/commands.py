@@ -1,5 +1,5 @@
 """Expose the business operations through the CLI and authenticated JSON transport."""
-from domain import taxa, proofs, lexicon, lookup, manifests
+from domain import taxa, proofs, lexicon, lookup, manifests, catalog_order
 
 ALL = ("viewer", "operator", "admin")
 TEAM = ("operator", "admin")
@@ -34,6 +34,36 @@ OPERATIONS = {
     'taxon-proofs': (proofs.evidence_for_taxon, TEAM),
     'lexicon-diagnostics': (lexicon.explain_gaps, TEAM),
     'refresh-identification-sheet': (manifests.rebase, TEAM),
+    # English supply-catalogue source query and proofing identification orders.
+    'catalog-source-query': (catalog_order.query_sources, ALL),
+    'query-catalog-sources': (catalog_order.query_sources, ALL),
+    'catalog-name-query': (catalog_order.query_sources, ALL),
+    'source-catalog-query': (catalog_order.query_sources, ALL),
+    'catalog-query': (catalog_order.query_sources, ALL),
+    'query-catalog': (catalog_order.query_sources, ALL),
+    'query-catalog-names': (catalog_order.query_sources, ALL),
+    'catalog-source': (catalog_order.query_sources, ALL),
+    'english-catalog-query': (catalog_order.query_sources, ALL),
+    'create-proof-order': (catalog_order.create_order, TEAM),
+    'open-proof-order': (catalog_order.create_order, TEAM),
+    'open-proof-sheet': (catalog_order.create_order, TEAM),
+    'create-proof-sheet': (catalog_order.create_order, TEAM),
+    'open-catalog-proof-sheet': (catalog_order.create_order, TEAM),
+    'create-catalog-order': (catalog_order.create_order, TEAM),
+    'open-catalog-order': (catalog_order.create_order, TEAM),
+    'create-catalog-proof': (catalog_order.create_order, TEAM),
+    'open-proofing-sheet': (catalog_order.create_order, TEAM),
+    'create-proofing-order': (catalog_order.create_order, TEAM),
+    'inspect-proof-order': (catalog_order.inspect_order, ALL),
+    'get-proof-order': (catalog_order.inspect_order, ALL),
+    'proof-order': (catalog_order.inspect_order, ALL),
+    'inspect-catalog-order': (catalog_order.inspect_order, ALL),
+    'get-catalog-order': (catalog_order.inspect_order, ALL),
+    'inspect-proof-sheet': (catalog_order.inspect_order, ALL),
+    'proof-sheet': (catalog_order.inspect_order, ALL),
+    'render-proof-labels': (catalog_order.render_order, ALL),
+    'print-proof-labels': (catalog_order.render_order, ALL),
+    'render-proof-sheet': (catalog_order.render_order, ALL),
 }
 
 NO_REPLAY = frozenset(OPERATIONS)

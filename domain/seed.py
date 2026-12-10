@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 
-from domain import lexicon,lookup,manifests,proofs
+from domain import catalog_order, lexicon, lookup, manifests, proofs
 
 
 def read(name):
@@ -22,10 +22,11 @@ def seed(conn):
         "INSERT OR IGNORE INTO proof_decisions VALUES (?,?,?,?,?)",
         ((row[0],row[8],row[7],1799999991,"Imported adjudication of catalog evidence") for row in written),
     )
+    catalog = catalog_order.install_catalog(conn)
     if not conn.execute("SELECT 1 FROM language_editions").fetchone():
         built=lexicon.build(conn,{"at":1799999992},"operator")
         lexicon.promote(conn,{"version":built["version"],"at":1799999992},"admin")
-    return {"taxa":len(nursery),"proofs":len(written)}
+    return {"taxa":len(nursery),"proofs":len(written),"catalog_sources":catalog["sources"]}
 
 
 
