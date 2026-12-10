@@ -1,0 +1,92 @@
+{
+  "proofs": [
+    [
+      "ES-001",
+      "AC-001",
+      "es",
+      "arce japonés",
+      "arce japones",
+      "Iberia garden registry AP-71",
+      "registry",
+      "approved",
+      2
+    ],
+    [
+      "JA-001",
+      "AC-001",
+      "ja",
+      "イロハモミジ",
+      "イロハモミジ",
+      "Tokyo botanical list AP-20",
+      "registry",
+      "approved",
+      2
+    ],
+    [
+      "ZH-001",
+      "AC-001",
+      "zh",
+      "鸡爪槭",
+      "鸡爪槭",
+      "东南苗木分类表 3 页",
+      "registry",
+      "approved",
+      2
+    ],
+    [
+      "EN-L",
+      "AC-001",
+      "en",
+      "garden maple",
+      "garden maple",
+      "Kew sample ledger 31",
+      "registry",
+      "approved",
+      2
+    ],
+    [
+      "EN-R",
+      "AC-002",
+      "en",
+      "garden maple",
+      "garden maple",
+      "North ridge catalogue JA-5",
+      "catalogue",
+      "approved",
+      2
+    ],
+    [
+      "EN-A",
+      "AC-002",
+      "en",
+      "fullmoon maple",
+      "fullmoon maple",
+      "North ridge catalogue JA-6",
+      "catalogue",
+      "approved",
+      2
+    ],
+    [
+      "EN-H",
+      "HY-005",
+      "en",
+      "bigleaf hydrangea",
+      "bigleaf hydrangea",
+      "Greenhouse reference HY-5",
+      "catalogue",
+      "approved",
+      2
+    ],
+    [
+      "OLD",
+      "AC-002",
+      "en",
+      "garden maple",
+      "garden maple",
+      "Damaged resale label 88",
+      "grower",
+      "rejected",
+      2
+    ]
+  ]
+}

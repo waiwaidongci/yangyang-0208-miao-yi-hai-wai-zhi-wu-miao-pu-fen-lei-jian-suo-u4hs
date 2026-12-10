@@ -1,0 +1,31 @@
+{
+  "taxa": [
+    [
+      "AC-001",
+      "Acer palmatum",
+      "Acer",
+      "Sapindaceae",
+      "active",
+      1,
+      1799999990
+    ],
+    [
+      "AC-002",
+      "Acer japonicum",
+      "Acer",
+      "Sapindaceae",
+      "active",
+      1,
+      1799999990
+    ],
+    [
+      "HY-005",
+      "Hydrangea macrophylla",
+      "Hydrangea",
+      "Hydrangeaceae",
+      "active",
+      1,
+      1799999990
+    ]
+  ]
+}
